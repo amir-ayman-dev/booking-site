@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book an appointment</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Book an appointment</h1>
+    <p class="lead">Pick a day and a time that suits you.</p>
+
+    <form id="booking-form" novalidate>
+      <fieldset>
+        <legend>Day</legend>
+        <div id="days" class="days"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Time</legend>
+        <div id="slots" class="slots"></div>
+      </fieldset>
+
+      <label>Name
+        <input id="name" name="name" type="text" autocomplete="name" required>
+      </label>
+      <label>Phone
+        <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+      </label>
+
+      <button type="submit">Request booking</button>
+      <p id="message" class="message" role="status"></p>
+    </form>
+
+    <section id="summary" class="summary" hidden></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
